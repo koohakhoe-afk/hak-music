@@ -1,0 +1,17 @@
+{
+  "name": "node-project",
+  "version": "1.0.0",
+  "description": "간단한 전자책 제작 프로그램",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . node=project --platform=win32 --arch=x64 --icon=assets/icon.png"
+  },
+  "dependencies": {
+    "ebook-maker": "file:",
+    "electron": "^26.0.0"
+  },
+  "devDependencies": {
+    "electron-packager": "^17.1.0"
+  }
+}
